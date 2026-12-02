@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="%LANG_ISO_CODE%">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="EventHub" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>EventHub</title>
+    <style>
+      html, body { height: 100%; margin: 0; overflow: hidden; }
+      body { position: fixed; inset: 0; background: #fff; }
+      #root {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        box-sizing: border-box;
+        overflow: hidden;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+        background: linear-gradient(var(--eventhub-top-color, #fff) env(safe-area-inset-top, 0px), #fff 0);
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>Enable JavaScript to open EventHub.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
